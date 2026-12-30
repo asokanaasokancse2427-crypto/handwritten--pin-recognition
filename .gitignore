@@ -1,0 +1,49 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment variables & secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Logs & temporary files
+*.log
+tmp/
+temp/
+uploads/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE & editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS metadata files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# Note: *.keras is intentionally NOT ignored so the trained CNN model (~2.6 MB)
+# stays tracked with the project. Uncomment below to ignore model files.
+# *.keras
